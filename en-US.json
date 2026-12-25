@@ -264,6 +264,7 @@
     "premium.status.inactive": "❌ Inactive",
     "premium.package.free": "Free",
     "premium.package.premium": "Premium",
+    "premium.package.premium-1w": "Premium 1 Week",
     "premium.package.premium-1m": "Premium 1 Month",
     "premium.package.premium-3m": "Premium 3 Months",
     "premium.package.premium-6m": "Premium 6 Months",
@@ -304,5 +305,12 @@
     "controlPanelModalHandler.unknownRepeatMode": "❌ Unknown repeat mode",
     "controlPanelModalHandler.unknownModal": "❌ Unknown modal submission",
     "control.noMusicPlaying": "❌ There is no music playing right now",
-    "command.seek.noCurrent": "❌ There is no music currently playing"
+    "command.seek.noCurrent": "❌ There is no music currently playing",
+    "command.redeem.success.title": "🎁 Code redeemed!",
+    "command.redeem.success.description": "You received **{0} days of HStudio Premium** 💎",
+    "command.redeem.success.expiration": "Premium active until: {0}",
+    "command.redeem.success.permanent": "Your Premium is permanent, so your expiry date does not change.",
+    "command.redeem.invalid": "❌ This code does not exist. Please check the spelling and try again.",
+    "command.redeem.expired": "❌ This code has expired.",
+    "command.redeem.alreadyRedeemed": "❌ You have already redeemed this code."
 }

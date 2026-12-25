@@ -264,6 +264,7 @@
     "premium.status.inactive": "❌ ปิดใช้งาน",
     "premium.package.free": "ฟรี",
     "premium.package.premium": "พรีเมี่ยม",
+    "premium.package.premium-1w": "พรีเมี่ยม 1 สัปดาห์",
     "premium.package.premium-1m": "พรีเมี่ยม 1 เดือน",
     "premium.package.premium-3m": "พรีเมี่ยม 3 เดือน",
     "premium.package.premium-6m": "พรีเมี่ยม 6 เดือน",
@@ -304,5 +305,12 @@
     "controlPanelModalHandler.unknownRepeatMode": "❌ โหมดการเล่นซ้ำที่ไม่รู้จัก",
     "controlPanelModalHandler.unknownModal": "❌ การส่งแบบฟอร์มที่ไม่รู้จัก",
     "control.noMusicPlaying": "❌ ไม่มีเพลงที่กำลังเล่นอยู่ในขณะนี้",
-    "command.seek.noCurrent": "❌ ไม่มีเพลงที่กำลังเล่นอยู่ในขณะนี้"
+    "command.seek.noCurrent": "❌ ไม่มีเพลงที่กำลังเล่นอยู่ในขณะนี้",
+    "command.redeem.success.title": "🎁 แลกโค้ดสำเร็จ!",
+    "command.redeem.success.description": "คุณได้รับ **HStudio Premium {0} วัน** 💎",
+    "command.redeem.success.expiration": "พรีเมี่ยมใช้ได้ถึง: {0}",
+    "command.redeem.success.permanent": "คุณมีพรีเมี่ยมถาวรอยู่แล้ว วันหมดอายุจึงไม่เปลี่ยน",
+    "command.redeem.invalid": "❌ ไม่พบโค้ดนี้ ลองตรวจตัวสะกดแล้วแลกใหม่อีกครั้ง",
+    "command.redeem.expired": "❌ โค้ดนี้หมดเขตแลกแล้ว",
+    "command.redeem.alreadyRedeemed": "❌ คุณเคยแลกโค้ดนี้ไปแล้ว"
 }
